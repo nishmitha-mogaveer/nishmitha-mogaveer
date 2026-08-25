@@ -1,5 +1,5 @@
 # 💫 About Me:
-I am a 2nd year CSE student at Canara Engineering College,Manglore.
+I am a 3rd year CSE student at Canara Engineering College,Manglore.
 
 
 ## 🌐 Socials:
